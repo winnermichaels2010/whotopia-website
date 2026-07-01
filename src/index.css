@@ -1,0 +1,97 @@
+:root {
+  --sidebar-width: 250px;
+}
+
+.theme-dark {
+  --brown-900: #1a0a02;
+  --brown-800: #2a1205;
+  --brown-700: #3b1c0a;
+  --brown-600: #5c3a1e;
+  --brown-500: #7a4e2d;
+  --brown-400: #9a6b40;
+  --brown-300: #c4a882;
+  --brown-200: #dec9a8;
+  --brown-100: #f5e6d3;
+  --red-800: #5a0000;
+  --red-700: #8b0000;
+  --red-600: #b91c1c;
+  --red-500: #cc2936;
+  --red-400: #dc2626;
+  --red-300: #f87171;
+  --page-bg: var(--brown-900);
+  --section-bg-odd: var(--brown-900);
+  --section-bg-even: var(--brown-800);
+  --card-bg: var(--brown-800);
+  --card-border: var(--brown-600);
+  --text-primary: var(--brown-100);
+  --text-secondary: var(--brown-300);
+  --text-muted: var(--brown-400);
+  --input-bg: var(--brown-800);
+  --input-border: var(--brown-600);
+  --sidebar-bg: linear-gradient(180deg, var(--brown-800) 0%, var(--brown-900) 100%);
+  --sidebar-border: var(--brown-600);
+  --sidebar-link: var(--brown-300);
+  --sidebar-link-hover: var(--brown-100);
+  --sidebar-footer-border: var(--brown-600);
+}
+
+.theme-light {
+  --brown-900: #f5e6d3;
+  --brown-800: #dec9a8;
+  --brown-700: #c4a882;
+  --brown-600: #9a6b40;
+  --brown-500: #7a4e2d;
+  --brown-400: #5c3a1e;
+  --brown-300: #3b1c0a;
+  --brown-200: #2a1205;
+  --brown-100: #1a0a02;
+  --red-800: #fef2f2;
+  --red-700: #b91c1c;
+  --red-600: #dc2626;
+  --red-500: #ef4444;
+  --red-400: #f87171;
+  --red-300: #fca5a5;
+  --page-bg: #faf6f0;
+  --section-bg-odd: #faf6f0;
+  --section-bg-even: #f0e8db;
+  --card-bg: #ffffff;
+  --card-border: #d4c5b0;
+  --text-primary: #1a0a02;
+  --text-secondary: #5c3a1e;
+  --text-muted: #9a6b40;
+  --input-bg: #ffffff;
+  --input-border: #d4c5b0;
+  --sidebar-bg: linear-gradient(180deg, #f0e8db 0%, #e0d2be 100%);
+  --sidebar-border: #d4c5b0;
+  --sidebar-link: #5c3a1e;
+  --sidebar-link-hover: #1a0a02;
+  --sidebar-footer-border: #d4c5b0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
